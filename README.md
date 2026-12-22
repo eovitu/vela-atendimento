@@ -159,6 +159,8 @@ O chat do navegador usa essas mesmas duas peças.
 - Só português e inglês.
 - O envio não tem nova tentativa. No navegador isso não faz falta, mas um canal externo vai precisar.
 
+A fonte das telas é a [Inter](https://github.com/rsms/inter), sob a [SIL Open Font License](src/main/resources/static/fonts/Inter-OFL.txt).
+
 ## Autor
 
 Victor Hugo Araujo: [LinkedIn](https://www.linkedin.com/in/eovitu) · [Portfólio](https://eovitu.com.br)
