@@ -2,6 +2,11 @@
 
 ![Chat do cliente e painel da equipe](docs/capa.jpg)
 
+<p align="center">
+  <a href="https://www.eovitu.com.br"><img src="docs/readme/portfolio.svg" height="44" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/eovitu"><img src="docs/readme/linkedin.svg" height="44" alt="LinkedIn"></a>
+</p>
+
 [![CI](https://github.com/eovitu/vela-atendimento/actions/workflows/ci.yml/badge.svg)](https://github.com/eovitu/vela-atendimento/actions/workflows/ci.yml)
 
 Demonstração de atendimento por chat com IA, em português e inglês. A IA roda no próprio computador, sem serviço pago nem chave de API. Ela responde dúvidas com textos cadastrados e passa a conversa para uma pessoa quando não sabe.
@@ -9,6 +14,12 @@ Demonstração de atendimento por chat com IA, em português e inglês. A IA rod
 A Vela Norte é uma consultoria de imigração fictícia. Todos os dados são inventados.
 
 **Stack:** Java 21, Spring Boot, Spring AI, Ollama (Qwen3 8B), H2 ou PostgreSQL, Flyway, JUnit. As telas são HTML, CSS e JavaScript puros.
+
+<p align="center">
+  <img src="docs/readme/1.svg" width="270" alt="R$ 0 com IA: ela roda no próprio computador">
+  <img src="docs/readme/2.svg" width="270" alt="136 testes, com a IA simulada">
+  <img src="docs/readme/3.svg" width="270" alt="Uma pessoa assume quando a IA não sabe">
+</p>
 
 ## Como funciona
 
@@ -80,7 +91,8 @@ Sem perfil, os dados ficam em um arquivo H2 na pasta `data`. Para usar PostgreSQ
 ./mvnw spring-boot:run "-Dspring-boot.run.profiles=postgres"
 ```
 
-## Rotas
+<details>
+<summary><b>Rotas da API</b></summary>
 
 | Rota | Método | O que faz |
 | --- | --- | --- |
@@ -94,6 +106,8 @@ Sem perfil, os dados ficam em um arquivo H2 na pasta `data`. Para usar PostgreSQ
 | `/api/desk/conversations/{id}/messages` | POST | Atendente responde |
 | `/api/desk/conversations/{id}/close` | POST | Encerra o atendimento |
 | `/api/desk/events` | GET | Avisa o painel quando algo muda (SSE) |
+
+</details>
 
 ## Segurança
 
