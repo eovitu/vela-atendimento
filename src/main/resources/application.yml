@@ -1,0 +1,42 @@
+server:
+  address: 127.0.0.1   # the agent panel has no login, so the demo only listens on this machine
+  port: 8080
+  shutdown: immediate  # open event streams would hold a graceful shutdown
+
+spring:
+  web:
+    resources:
+      cache:
+        cachecontrol:
+          no-cache: true
+  application:
+    name: vela-atendimento
+  threads:
+    virtual:
+      enabled: true
+  datasource:
+    url: jdbc:h2:file:./data/vela
+    username: sa
+    password: ""
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  mvc:
+    problemdetails:
+      enabled: true
+  http:
+    clients:
+      connect-timeout: 2s
+      read-timeout: 30s  # past this the customer goes to a person
+  ai:
+    retry:
+      max-attempts: 1
+    ollama:
+      base-url: ${OLLAMA_URL:http://localhost:11434}
+      init:
+        pull-model-strategy: never
+
+vela:
+  ai:
+    model: ${VELA_MODEL:qwen3:8b}

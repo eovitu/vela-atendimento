@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/vela}
+    username: ${DB_USER:vela}
+    password: ${DB_PASSWORD:vela}
