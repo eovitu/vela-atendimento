@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>Vela Norte: atendimento por chat com IA e equipe humana (demo)</title>
+  <meta name="description" content="Demonstração de atendimento por chat em português e inglês. A IA responde só com respostas cadastradas e passa a conversa para uma pessoa quando não sabe.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vela Norte">
+  <meta property="og:title" content="Atendimento por chat com IA e equipe humana (demo)">
+  <meta property="og:description" content="A IA responde só com respostas cadastradas e passa a conversa para uma pessoa quando não sabe. Empresa fictícia.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+  <main class="chat">
+    <header>
+      <div class="avatar" id="avatar"></div>
+      <div class="who"><h1 id="name">Vela Norte</h1><p id="status" role="status"></p></div>
+      <div class="langs" id="langs"></div>
+    </header>
+    <div class="scroll" id="scroll">
+      <section class="start" id="start" hidden>
+        <h2 id="start-title">Como podemos ajudar?</h2>
+        <p id="start-text">A assistente responde dúvidas sobre o atendimento. Para falar do seu caso, ela chama uma pessoa.</p>
+        <div id="suggestions"></div>
+      </section>
+      <ol class="thread" id="thread" role="log" aria-live="polite"></ol>
+    </div>
+    <form class="composer" id="composer">
+      <textarea rows="1" maxlength="1000"></textarea>
+      <button class="send" disabled></button>
+    </form>
+    <footer id="note">Demonstração. A Vela Norte é uma empresa fictícia.</footer>
+    <noscript>Este chat precisa de JavaScript.</noscript>
+  </main>
+  <script type="module" src="chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel da equipe</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="painel.css">
+</head>
+<body>
+  <aside>
+    <header><h1 id="title"></h1><div class="langs" id="langs"></div></header>
+    <p id="connection" role="status" hidden></p>
+    <nav id="groups"></nav>
+  </aside>
+  <main id="main">
+    <p class="nothing" id="nothing"></p>
+    <article id="detail" hidden>
+      <header>
+        <button class="back" id="back" type="button"></button>
+        <div class="who"><h2 id="name"></h2><p id="meta"></p></div>
+        <button class="primary" id="claim" type="button"></button>
+        <button class="quiet" id="close" type="button"></button>
+      </header>
+      <div class="scroll" id="scroll">
+        <section class="brief" id="brief">
+          <h3 id="summary-title"></h3>
+          <p class="summary" id="summary"></p>
+          <h3 id="case-title"></h3>
+          <p id="case"></p>
+        </section>
+        <ol class="thread" id="thread" role="log" aria-live="polite"></ol>
+      </div>
+      <p class="error" id="error" role="alert" hidden></p>
+      <form class="composer" id="composer">
+        <textarea rows="1" maxlength="1000"></textarea>
+        <button class="send" disabled></button>
+      </form>
+    </article>
+  </main>
+  <script type="module" src="painel.js"></script>
+</body>
+</html>
