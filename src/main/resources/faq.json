@@ -1,0 +1,182 @@
+[
+  {
+    "id": "horario",
+    "topic": {
+      "pt": "Horário",
+      "en": "Opening hours"
+    },
+    "question": {
+      "pt": "Qual é o horário de atendimento?",
+      "en": "What are your opening hours?"
+    },
+    "answer": {
+      "pt": "Atendemos de segunda a sexta, das 9h às 18h, no horário de Brasília. Não atendemos aos sábados e domingos.",
+      "en": "We are open Monday to Friday, 9 am to 6 pm, Brasília time. We are closed on Saturdays and Sundays."
+    }
+  },
+  {
+    "id": "servicos",
+    "topic": {
+      "pt": "Serviços",
+      "en": "Services"
+    },
+    "question": {
+      "pt": "Que serviços vocês oferecem?",
+      "en": "What services do you offer?"
+    },
+    "answer": {
+      "pt": "Ajudamos a organizar documentos, preencher formulários e acompanhar prazos do processo. A orientação sobre cada caso é feita por uma pessoa da equipe.",
+      "en": "We help you organize documents, fill in forms and keep track of deadlines. Guidance on each case comes from a person on our team."
+    }
+  },
+  {
+    "id": "primeira-conversa",
+    "topic": {
+      "pt": "Primeira conversa",
+      "en": "First consultation"
+    },
+    "question": {
+      "pt": "Como funciona a primeira conversa?",
+      "en": "How does the first consultation work?"
+    },
+    "answer": {
+      "pt": "A primeira conversa dura 30 minutos, por vídeo. Uma pessoa da equipe ouve o seu caso e explica as próximas etapas do atendimento.",
+      "en": "The first consultation is a 30-minute video call. Someone from our team listens to your case and explains the next steps of our service."
+    }
+  },
+  {
+    "id": "preco",
+    "topic": {
+      "pt": "Preço",
+      "en": "Price"
+    },
+    "question": {
+      "pt": "Quanto custa a primeira conversa?",
+      "en": "How much does the first consultation cost?"
+    },
+    "answer": {
+      "pt": "A primeira conversa custa R$ 150. O valor é descontado se você contratar o serviço depois.",
+      "en": "The first consultation costs R$ 150. We deduct that amount if you hire our service afterwards."
+    }
+  },
+  {
+    "id": "agendar",
+    "topic": {
+      "pt": "Agendamento",
+      "en": "Booking"
+    },
+    "question": {
+      "pt": "Como eu agendo um horário?",
+      "en": "How do I book an appointment?"
+    },
+    "answer": {
+      "pt": "O agendamento é feito por aqui, com uma pessoa da equipe. Escreva \"quero falar com uma pessoa\" e eu passo a conversa.",
+      "en": "You book right here, with a person on our team. Write \"I want to talk to a person\" and I will pass you on."
+    }
+  },
+  {
+    "id": "remarcar",
+    "topic": {
+      "pt": "Remarcação",
+      "en": "Rescheduling"
+    },
+    "question": {
+      "pt": "Posso remarcar ou cancelar um horário?",
+      "en": "Can I reschedule or cancel an appointment?"
+    },
+    "answer": {
+      "pt": "Pode. Remarcar ou cancelar é gratuito até 24 horas antes do horário marcado.",
+      "en": "Yes. Rescheduling or cancelling is free up to 24 hours before your appointment."
+    }
+  },
+  {
+    "id": "pagamento",
+    "topic": {
+      "pt": "Pagamento",
+      "en": "Payment"
+    },
+    "question": {
+      "pt": "Quais são as formas de pagamento?",
+      "en": "Which payment methods do you accept?"
+    },
+    "answer": {
+      "pt": "Aceitamos Pix, cartão de crédito em até 3 vezes e transferência bancária.",
+      "en": "We accept Pix, credit card in up to 3 installments and bank transfer."
+    }
+  },
+  {
+    "id": "documentos",
+    "topic": {
+      "pt": "Documentos",
+      "en": "Documents"
+    },
+    "question": {
+      "pt": "Que documentos eu levo para a primeira conversa?",
+      "en": "Which documents do I need for the first consultation?"
+    },
+    "answer": {
+      "pt": "Para a primeira conversa, tenha em mãos um documento com foto e, se tiver, o passaporte. A equipe pede o restante depois.",
+      "en": "For the first consultation, have a photo ID at hand and your passport if you have one. Our team will ask for the rest later."
+    }
+  },
+  {
+    "id": "local",
+    "topic": {
+      "pt": "Local",
+      "en": "Location"
+    },
+    "question": {
+      "pt": "Onde vocês ficam? O atendimento é presencial?",
+      "en": "Where are you located? Can I visit in person?"
+    },
+    "answer": {
+      "pt": "Nosso atendimento é todo online, por mensagem e por vídeo. Não temos escritório aberto ao público.",
+      "en": "We work fully online, by message and video. We do not have an office open to the public."
+    }
+  },
+  {
+    "id": "idiomas",
+    "topic": {
+      "pt": "Idiomas",
+      "en": "Languages"
+    },
+    "question": {
+      "pt": "Em quais idiomas vocês atendem?",
+      "en": "Which languages do you speak?"
+    },
+    "answer": {
+      "pt": "Atendemos em português e em inglês.",
+      "en": "We speak Portuguese and English."
+    }
+  },
+  {
+    "id": "retorno",
+    "topic": {
+      "pt": "Tempo de resposta",
+      "en": "Response time"
+    },
+    "question": {
+      "pt": "Em quanto tempo uma pessoa me responde?",
+      "en": "How long until a person replies to me?"
+    },
+    "answer": {
+      "pt": "A equipe responde em até 1 dia útil. Em geral, no mesmo dia.",
+      "en": "Our team replies within 1 business day, usually on the same day."
+    }
+  },
+  {
+    "id": "privacidade",
+    "topic": {
+      "pt": "Privacidade",
+      "en": "Privacy"
+    },
+    "question": {
+      "pt": "O que vocês fazem com os meus dados?",
+      "en": "What do you do with my data?"
+    },
+    "answer": {
+      "pt": "Usamos seus dados só para o atendimento e não compartilhamos com terceiros. Você pode pedir a exclusão quando quiser.",
+      "en": "We only use your data to assist you and do not share it with third parties. You can ask us to delete it at any time."
+    }
+  }
+]
